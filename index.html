@@ -1,0 +1,129 @@
+ <!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Вітаємо, з Днем народження!</title>
+
+  <!-- ✅ Open Graph (Facebook, Telegram) -->
+  <meta property="og:title" content="🎁 Вітаємо з Днем народження! Натисни на зображення — тебе чекає привітання🎈" />
+  <meta property="og:image" content="https://dariatkachenko-prog.github.io/HappyBirthdayDasha/preview.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://dariatkachenko-prog.github.io/HappyBirthdayDasha/" />
+  <meta property="og:type" content="website" />
+
+  <!-- ✅ Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="🎁 Вітаємо з Днем народження! Натисни на зображення — тебе чекає привітання🎈" />
+  <meta name="twitter:image" content="https://dariatkachenko-prog.github.io/HappyBirthdayDasha/preview.jpg" />
+
+  <!-- ✅ Email Preview -->
+  <meta name="description" content="🎁 Вітаємо з Днем народження! Натисни на зображення — тебе чекає привітання🎈" />
+  <meta name="keywords" content="День народження, привітання, подарунок, сюрприз, святкування" />
+
+  <!-- Подключение шрифта через Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+  
+  <!-- Подключение шрифта через Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+  
+  <!-- Подключение стилей -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Встроенные стили для шрифта -->
+  <style>
+    /* Применяем шрифт ко всему сайту */
+    body {
+      font-family: 'Dancing Script', cursive, sans-serif; /* Основной шрифт + fallback */
+    }
+
+    /* Применение шрифта для других элементов */
+    .h1-line {
+      font-family: 'Dancing Script', cursive, sans-serif;
+    }
+
+    .emoji-inline {
+      font-family: 'Dancing Script', cursive, sans-serif;
+    }
+
+    .click-text {
+      font-family: 'Dancing Script', cursive, sans-serif;
+    }
+
+    .congrats-text p {
+      font-family: 'Dancing Script', cursive, sans-serif;
+    }
+
+    /* Стили для мобильных устройств */
+    @media screen and (max-width: 768px) {
+      body {
+        font-family: 'Dancing Script', cursive, sans-serif; /* Обеспечиваем корректное отображение шрифта на мобильных */
+      }
+
+      h1 {
+        font-size: 1.8rem; /* Подгонка шрифта для мобильных */
+      }
+
+      .click-text {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+
+
+
+<body>
+  <div class="card">
+    <h1>
+      <span class="h1-line line1">
+        ДАША 🎉 
+      </span>
+      <span class="h1-line line2">ВІТАЄМО ТЕБЕ З ДНЕМ НАРОДЖЕННЯ!</span>
+    </h1>
+
+    <div class="cake-container" id="cake-wrapper">
+      <img src="cake.png" alt="Торт" id="cake" />
+      <img src="candle-lit.png" alt="Зажженная свеча" id="candle-lit" class="hidden" />
+      <span class="click-text"> Натисни на торт 👇</span>
+    </div>
+
+    <div class="congrats-wrapper hidden">
+      <div class="congrats-text">
+        <div class="congrats-text-inner">
+          <p>
+            <span class="line">Бажаємо, щоб кожен день приносив енергію та нові можливості,</span><br />
+            <span class="line">а рішення приймались з легкістю і натхненням.</span><br />
+            <span class="line">Нехай кожен крок наближає до великих мрій,</span><br />
+            <span class="line">а життя дарує моменти, які залишають слід у серці. </span><br /><br />
+            <em class="signature">Твоя команда АФ “Наша Бухгалтерія”✨ </em>
+          </p>
+        </div>
+      </div>
+      <div class="congrats-photo">
+        <img src="congrats-image.png" alt="Привітальне фото" />
+      </div>
+    </div>
+  </div>
+
+  <audio id="bg-music" src="music.mp3" loop></audio>
+  <audio id="open-sound" src="open.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
